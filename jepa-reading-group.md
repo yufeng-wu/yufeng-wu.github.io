@@ -32,7 +32,7 @@ The group meets once a week for three weeks, with one paper per week and one hou
 
 ## Week 1 reading guide
 
-Pages 2–32 of LeCun's paper (version 0.9.2, linked in the schedule), skipping Sections 3.2–3.3, with 10 pages to read closely. Expect about 1.5 hours if you are new to JEPA.
+Pages 2–32 of LeCun's paper (version 0.9.2, linked in the schedule). Expect about 1.5 hours if you are new to JEPA.
 
 <div class="table-scroll" markdown="1">
 
