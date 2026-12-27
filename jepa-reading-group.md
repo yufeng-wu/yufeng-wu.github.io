@@ -16,6 +16,7 @@ The group meets once a week for three weeks, with one paper per week and one hou
 - Read the paper before you come.
 - Nothing else to prepare. No slides, no presentations.
 - No JEPA background needed.
+- No formal commitment, and attendance is not mandatory. Just come to the sessions you can and have fun!
 
 ## Schedule
 
