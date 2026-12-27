@@ -11,6 +11,12 @@ Jan 2027 @ EWSC
 
 The group meets once a week for three weeks, with one paper per week and one hour of discussion per session. It is aimed at PhD students and postdocs in the lab. The meeting time is TBD.
 
+## Participation
+
+- Read the paper before the session and make a reasonable effort to understand its main ideas.
+- No slides and no presentations.
+- No formal commitment, and attendance is not mandatory. Come to the sessions you can.
+
 ## Schedule
 
 <div class="table-scroll" markdown="1">
