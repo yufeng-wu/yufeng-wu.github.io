@@ -13,9 +13,9 @@ The group meets once a week for three weeks, with one paper per week and one hou
 
 ## Participation
 
-- Read the paper before the session and make a reasonable effort to understand its main ideas.
-- No slides and no presentations.
-- No formal commitment, and attendance is not mandatory. Come to the sessions you can.
+- Read the paper before you come.
+- Nothing else to prepare. No slides, no presentations.
+- No JEPA background needed.
 
 ## Schedule
 
