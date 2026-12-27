@@ -1,17 +1,11 @@
 ---
 layout: standalone
 title: World Models / JEPA Reading Group
-heading: World Models / JEPA
-subheading: Reading Group
-term: Jan 2027 @ EWSC
-nav:
-  - name: Format
-    anchor: format
-  - name: Schedule
-    anchor: schedule
-  - name: Week 1
-    anchor: week-1-reading-guide
 ---
+
+# World Models / JEPA Reading Group
+
+Jan 2027 @ EWSC
 
 ## Format
 
